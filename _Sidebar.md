@@ -1,0 +1,17 @@
+* [Home](https://github.com/TEF-Dev/iwentys/wiki/Home)
+* [Current state](https://github.com/TEF-Dev/iwentys/wiki/current-state)
+* [Ideas](https://github.com/TEF-Dev/iwentys/wiki/ideas)
+* [Discuss](https://github.com/TEF-Dev/iwentys/wiki/discuss)
+* Epics
+  * [study-path](https://github.com/TEF-Dev/iwentys/wiki/study-path)
+  * [coding-path](https://github.com/TEF-Dev/iwentys/wiki/coding-path)
+  * [social-path](https://github.com/TEF-Dev/iwentys/wiki/social-path)
+* User stories
+  * [account-management](https://github.com/TEF-Dev/iwentys/wiki/account-management)
+  * [events](https://github.com/TEF-Dev/iwentys/wiki/events)
+  * [github-integration-base](https://github.com/TEF-Dev/iwentys/wiki/github-integration-base)
+  * [hidden-user](https://github.com/TEF-Dev/iwentys/wiki/hidden-user)
+  * [isu-integration](https://github.com/TEF-Dev/iwentys/wiki/isu-integration)
+  * [newsfeed](https://github.com/TEF-Dev/iwentys/wiki/newsfeed)
+  * [task-traking](https://github.com/TEF-Dev/iwentys/wiki/task-traking)
+  * [user-tags](https://github.com/TEF-Dev/iwentys/wiki/user-tags)
