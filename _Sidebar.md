@@ -7,14 +7,20 @@
     * [study-path](https://github.com/TEF-Dev/iwentys/wiki/study-path)
     * [student-profile](https://github.com/TEF-Dev/iwentys/wiki/student-profile)
     * [info-portal](https://github.com/TEF-Dev/iwentys/wiki/info-portal)
+    * [subject-rate](https://github.com/TEF-Dev/iwentys/wiki/subject-rate)
   * Coding
     * [coding-path](https://github.com/TEF-Dev/iwentys/wiki/coding-path)
     * [coding-profile](https://github.com/TEF-Dev/iwentys/wiki/coding-profile)
     * [guilds](https://github.com/TEF-Dev/iwentys/wiki/guilds)
+    * [tournaments](https://github.com/TEF-Dev/iwentys/wiki/tournaments)
+    * [totems](https://github.com/TEF-Dev/iwentys/wiki/totems)
   * Social
     * [social-path](https://github.com/TEF-Dev/iwentys/wiki/social-path)
   * Gamifications
     * [company-map](https://github.com/TEF-Dev/iwentys/wiki/company-map)
+    * [bars-points](https://github.com/TEF-Dev/iwentys/wiki/bars-points)
+    * [quests](https://github.com/TEF-Dev/iwentys/wiki/quests)
+    * [achivements](https://github.com/TEF-Dev/iwentys/wiki/achivements)
   * Tools
     * [account-management](https://github.com/TEF-Dev/iwentys/wiki/account-management)
     * [github-integration-base](https://github.com/TEF-Dev/iwentys/wiki/github-integration-base)
