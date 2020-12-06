@@ -1,6 +1,6 @@
 1. Guild
    1. Profile view
-   2. Reppository selecting
+   2. Repository selecting
    3. Tribute lsit for totem
    4. Sending tribute response
    5. Guild leader board + search
@@ -16,4 +16,3 @@
 4. Tournament
    1. Profile
    2. All tournaments list
-   3. 
